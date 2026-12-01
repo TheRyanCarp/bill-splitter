@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import ThemeToggle from "./theme-toggle";
 
 const TIP_PRESETS = [0, 15, 18, 20, 25];
 
@@ -57,7 +58,10 @@ export default function BillSplitter() {
           <h1>Bill Splitter</h1>
           <p className="subtitle">Split the bill, tax and tip evenly.</p>
         </div>
-        <button onClick={reset}>Reset</button>
+        <div className="actions">
+          <ThemeToggle />
+          <button onClick={reset}>Reset</button>
+        </div>
       </header>
 
       <section className="card">

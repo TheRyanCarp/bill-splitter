@@ -8,6 +8,20 @@
   --accent-text: #ffffff;
   --accent-soft: #e3f2ec;
   --danger: #b3261e;
+  color-scheme: light;
+}
+
+:root[data-theme="dark"] {
+  --bg: #121417;
+  --card: #1c1f24;
+  --text: #e8eaed;
+  --muted: #9aa1ac;
+  --border: #33383f;
+  --accent: #3fb68b;
+  --accent-text: #0d1f18;
+  --accent-soft: #173a2d;
+  --danger: #f28b82;
+  color-scheme: dark;
 }
 
 * {
@@ -36,6 +50,12 @@ header {
   justify-content: space-between;
   gap: 12px;
   margin-bottom: 24px;
+}
+
+.actions {
+  display: flex;
+  gap: 8px;
+  flex-shrink: 0;
 }
 
 h1 {
